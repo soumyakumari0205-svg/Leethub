@@ -86,6 +86,7 @@ I will continuously update this repository as I solve more problems.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/soumyakumari0205-svg/Leethub/tree/master/0020-valid-parentheses) |
+| [0094-binary-tree-inorder-traversal](https://github.com/soumyakumari0205-svg/Leethub/tree/master/0094-binary-tree-inorder-traversal) |
 | [1021-remove-outermost-parentheses](https://github.com/soumyakumari0205-svg/Leethub/tree/master/1021-remove-outermost-parentheses) |
 ## Bracket Sequences
 |  |
@@ -141,6 +142,7 @@ I will continuously update this repository as I solve more problems.
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/soumyakumari0205-svg/Leethub/tree/master/0094-binary-tree-inorder-traversal) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/soumyakumari0205-svg/Leethub/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
 |  |
@@ -150,4 +152,12 @@ I will continuously update this repository as I solve more problems.
 |  |
 | ------- |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/soumyakumari0205-svg/Leethub/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+## Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/soumyakumari0205-svg/Leethub/tree/master/0094-binary-tree-inorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/soumyakumari0205-svg/Leethub/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->

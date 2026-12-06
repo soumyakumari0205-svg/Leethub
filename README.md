@@ -88,6 +88,7 @@ I will continuously update this repository as I solve more problems.
 | [0020-valid-parentheses](https://github.com/soumyakumari0205-svg/Leethub/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/soumyakumari0205-svg/Leethub/tree/master/0094-binary-tree-inorder-traversal) |
 | [0225-implement-stack-using-queues](https://github.com/soumyakumari0205-svg/Leethub/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/soumyakumari0205-svg/Leethub/tree/master/0232-implement-queue-using-stacks) |
 | [1021-remove-outermost-parentheses](https://github.com/soumyakumari0205-svg/Leethub/tree/master/1021-remove-outermost-parentheses) |
 ## Bracket Sequences
 |  |
@@ -165,8 +166,10 @@ I will continuously update this repository as I solve more problems.
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/soumyakumari0205-svg/Leethub/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/soumyakumari0205-svg/Leethub/tree/master/0232-implement-queue-using-stacks) |
 ## Queue
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/soumyakumari0205-svg/Leethub/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/soumyakumari0205-svg/Leethub/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
